@@ -59,7 +59,7 @@ Use synthetic data and designated test systems for simulations. Never test destr
 
 ## Related collections
 
-Browse the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for academic writing, productivity, product marketing, and chess prompts.
+Browse the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for academic writing, productivity, product marketing, and chess prompts. For role-based VS Code profiles, see [Software Agent Prompts](https://github.com/RugerDiv/software-agents).
 
 ## License
 
