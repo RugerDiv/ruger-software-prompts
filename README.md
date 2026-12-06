@@ -25,10 +25,31 @@ Long-form, standalone prompts for planning, debugging, testing, simulating user 
 
 ## How to use
 
-1. Open the prompt that matches the task.
-2. Copy the full prompt, including its rules and output format.
-3. Fill in the request, repository context, test environment, and other relevant fields.
-4. Review the response against the repository and run the checks it recommends. A prompt cannot prove that code or tests work.
+### Clone or download
+
+Install Git, open a terminal, and run:
+
+```powershell
+git clone https://github.com/RugerDiv/software-development-prompts.git
+cd software-development-prompts
+```
+
+To get later updates, run this from inside the `software-development-prompts` folder:
+
+```powershell
+git pull origin main
+```
+
+Without Git, open this repository on GitHub and choose **Code > Download ZIP**.
+
+### Run a prompt
+
+These files are Markdown templates; there is no package to install and no program to run.
+
+1. Open the `prompts/software/` folder and choose a prompt from the catalog above.
+2. Open its `.md` file and copy the entire contents, including the rules and input fields at the end.
+3. Paste it into a new AI chat. Fill in the request, repository context, relevant files, and test environment requested by that prompt.
+4. Review the response against the actual code. Run tests yourself and report their real outcomes; a prompt cannot prove that code or tests work.
 
 These are complete task prompts, not short summaries. They are intended to be adapted to a repository's instructions and actual test commands.
 
